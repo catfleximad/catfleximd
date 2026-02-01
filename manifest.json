@@ -1,0 +1,18 @@
+
+{
+  "name": "STE CatFlex ERP",
+  "short_name": "CatFlex",
+  "description": "Système de gestion intelligent STE CatFlex",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/5968/5968260.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

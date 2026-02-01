@@ -1,0 +1,9 @@
+
+{
+  "name": "STE CatFlex ERP",
+  "description": "Système de gestion intégré pour STE CatFlex : Facturation, Devis, Commandes, Livraison, Stock, Chèques, Crédits et Analyses intelligentes.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
